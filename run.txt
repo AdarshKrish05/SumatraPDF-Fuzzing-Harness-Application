@@ -1,0 +1,17 @@
+For compilation:
+g++ -O2 Fuzzer_OOP_fixed.cpp -o fuzzer.exe -I sqlite3/include sqlite3/lib/libsqlite3.a
+
+For running:
+fuzzer.exe "C:\Program Files\SumatraPDF\SumatraPDF.exe" 10
+
+For database:
+step 1:
+sqlite3.exe outputs\fuzzing.db
+
+Then see for tables:
+.tables
+
+Then u see 2 tables like crashes and sessions
+Now see the content of them
+1. SELECT * FROM crashes
+2. SELECT * FROM sessions

@@ -1,0 +1,246 @@
+[2025-10-14 16:03:07] [INFO] === Starting fuzzing session ===
+[2025-10-14 16:03:07] [INFO] Target: SumatraPDF.exe
+[2025-10-14 16:03:07] [INFO] Timeout: 5000ms
+[2025-10-14 16:03:07] [INFO] Max iterations: 10
+[2025-10-14 16:03:07] [INFO] Found 5 seed files
+[2025-10-14 16:03:07] [INFO] Registered 5 mutators
+[2025-10-14 16:03:07] [INFO] Loaded 5 valid seeds
+[2025-10-14 16:03:07] [INFO] Starting fuzzing loop...
+[2025-10-14 16:04:03] [INFO] === Fuzzing session complete ===
+[2025-10-14 16:04:03] [INFO] Total iterations: 10
+[2025-10-14 16:04:03] [INFO] Total crashes: 0
+[2025-10-14 16:04:03] [INFO] Total timeouts: 10
+[2025-10-14 16:04:03] [INFO] Total errors: 0
+[2025-10-14 16:04:03] [INFO] Total time: 56 seconds
+[2025-10-14 16:04:03] [INFO] Average rate: 0.18 exec/s
+[2025-10-14 19:10:39] [INFO] === Starting fuzzing session ===
+[2025-10-14 19:10:39] [INFO] Target: SumatraPDF.exe
+[2025-10-14 19:10:39] [INFO] Timeout: 5000ms
+[2025-10-14 19:10:39] [INFO] Max iterations: 1000
+[2025-10-14 19:10:39] [INFO] Found 5 seed files
+[2025-10-14 19:10:39] [INFO] Registered 5 mutators
+[2025-10-14 19:10:39] [INFO] Loaded 5 valid seeds
+[2025-10-14 19:10:39] [INFO] Starting fuzzing loop...
+[2025-10-14 19:20:01] [INFO] Progress: 100/1000 (10.0%) Rate: 0.18 exec/s Crashes: 0
+[2025-10-14 19:29:13] [INFO] Progress: 200/1000 (20.0%) Rate: 0.18 exec/s Crashes: 0
+[2025-10-14 19:38:24] [INFO] Progress: 300/1000 (30.0%) Rate: 0.18 exec/s Crashes: 0
+[2025-10-14 19:47:37] [INFO] Progress: 400/1000 (40.0%) Rate: 0.18 exec/s Crashes: 0
+[2025-10-14 20:20:40] [INFO] === Starting fuzzing session ===
+[2025-10-14 20:20:40] [INFO] Target: SumatraPDF.exe
+[2025-10-14 20:20:40] [INFO] Timeout: 5000ms
+[2025-10-14 20:20:40] [INFO] Max iterations: 10
+[2025-10-14 20:20:40] [INFO] Found 5 seed files
+[2025-10-14 20:20:40] [INFO] Registered 5 mutators
+[2025-10-14 20:20:40] [INFO] Loaded 5 valid seeds
+[2025-10-14 20:20:40] [INFO] Starting fuzzing loop...
+[2025-10-14 20:21:36] [INFO] === Fuzzing session complete ===
+[2025-10-14 20:21:36] [INFO] Total iterations: 10
+[2025-10-14 20:21:36] [INFO] Total crashes: 0
+[2025-10-14 20:21:36] [INFO] Total timeouts: 10
+[2025-10-14 20:21:36] [INFO] Total errors: 0
+[2025-10-14 20:21:36] [INFO] Total time: 56 seconds
+[2025-10-14 20:21:36] [INFO] Average rate: 0.18 exec/s
+[2025-10-14 20:44:00] [INFO] === Starting fuzzing session ===
+[2025-10-14 20:44:00] [INFO] Target: SumatraPDF.exe
+[2025-10-14 20:44:00] [INFO] Timeout: 5000ms
+[2025-10-14 20:44:00] [INFO] Max iterations: 10
+[2025-10-14 20:44:00] [INFO] Found 6 seed files
+[2025-10-14 20:44:00] [INFO] Registered 5 mutators
+[2025-10-14 20:44:00] [INFO] Loaded 6 valid seeds
+[2025-10-14 20:44:00] [INFO] Starting fuzzing loop...
+[2025-10-14 20:44:07] [INFO] === Fuzzing session complete ===
+[2025-10-14 20:44:07] [INFO] Total iterations: 10
+[2025-10-14 20:44:07] [INFO] Total crashes: 0
+[2025-10-14 20:44:07] [INFO] Total timeouts: 0
+[2025-10-14 20:44:07] [INFO] Total errors: 0
+[2025-10-14 20:44:07] [INFO] Total time: 7 seconds
+[2025-10-14 20:44:07] [INFO] Average rate: 1.43 exec/s
+[2025-10-14 20:46:36] [INFO] === Starting fuzzing session ===
+[2025-10-14 20:46:36] [INFO] Target: SumatraPDF.exe
+[2025-10-14 20:46:36] [INFO] Timeout: 5000ms
+[2025-10-14 20:46:36] [INFO] Max iterations: 20
+[2025-10-14 20:46:36] [INFO] Found 6 seed files
+[2025-10-14 20:46:36] [INFO] Registered 5 mutators
+[2025-10-14 20:46:36] [INFO] Loaded 6 valid seeds
+[2025-10-14 20:46:36] [INFO] Starting fuzzing loop...
+[2025-10-14 20:46:51] [INFO] === Fuzzing session complete ===
+[2025-10-14 20:46:51] [INFO] Total iterations: 20
+[2025-10-14 20:46:51] [INFO] Total crashes: 0
+[2025-10-14 20:46:51] [INFO] Total timeouts: 0
+[2025-10-14 20:46:51] [INFO] Total errors: 0
+[2025-10-14 20:46:51] [INFO] Total time: 15 seconds
+[2025-10-14 20:46:51] [INFO] Average rate: 1.33 exec/s
+[2025-10-14 20:50:51] [INFO] === Starting fuzzing session ===
+[2025-10-14 20:50:51] [INFO] Target: SumatraPDF.exe
+[2025-10-14 20:50:51] [INFO] Timeout: 5000ms
+[2025-10-14 20:50:51] [INFO] Max iterations: 30
+[2025-10-14 20:50:51] [INFO] Found 6 seed files
+[2025-10-14 20:50:51] [INFO] Registered 5 mutators
+[2025-10-14 20:50:51] [INFO] Loaded 6 valid seeds
+[2025-10-14 20:50:51] [INFO] Starting fuzzing loop...
+[2025-10-14 20:53:38] [INFO] === Fuzzing session complete ===
+[2025-10-14 20:53:38] [INFO] Total iterations: 30
+[2025-10-14 20:53:38] [INFO] Total crashes: 0
+[2025-10-14 20:53:38] [INFO] Total timeouts: 30
+[2025-10-14 20:53:38] [INFO] Total errors: 0
+[2025-10-14 20:53:38] [INFO] Total time: 167 seconds
+[2025-10-14 20:53:38] [INFO] Average rate: 0.18 exec/s
+[2025-10-14 20:57:57] [INFO] === Starting fuzzing session ===
+[2025-10-14 20:57:57] [INFO] Target: SumatraPDF.exe
+[2025-10-14 20:57:57] [INFO] Timeout: 5000ms
+[2025-10-14 20:57:57] [INFO] Max iterations: 30
+[2025-10-14 20:57:57] [INFO] Found 6 seed files
+[2025-10-14 20:57:57] [INFO] Registered 5 mutators
+[2025-10-14 20:57:57] [INFO] Loaded 6 valid seeds
+[2025-10-14 20:57:57] [INFO] Starting fuzzing loop...
+[2025-10-14 21:09:00] [INFO] === Starting fuzzing session ===
+[2025-10-14 21:09:00] [INFO] Target: SumatraPDF.exe
+[2025-10-14 21:09:00] [INFO] Timeout: 5000ms
+[2025-10-14 21:09:00] [INFO] Max iterations: 10
+[2025-10-14 21:09:00] [INFO] Found 6 seed files
+[2025-10-14 21:09:00] [INFO] Registered 5 mutators
+[2025-10-14 21:09:00] [INFO] Loaded 6 valid seeds
+[2025-10-14 21:09:00] [INFO] Starting fuzzing loop...
+[2025-10-14 21:09:56] [INFO] === Fuzzing session complete ===
+[2025-10-14 21:09:56] [INFO] Total iterations: 10
+[2025-10-14 21:09:56] [INFO] Total crashes: 0
+[2025-10-14 21:09:56] [INFO] Total timeouts: 10
+[2025-10-14 21:09:56] [INFO] Total errors: 0
+[2025-10-14 21:09:56] [INFO] Total time: 56 seconds
+[2025-10-14 21:09:56] [INFO] Average rate: 0.18 exec/s
+[2025-10-14 21:29:21] [INFO] === Starting fuzzing session ===
+[2025-10-14 21:29:21] [INFO] Target: SumatraPDF.exe
+[2025-10-14 21:29:21] [INFO] Timeout: 5000ms
+[2025-10-14 21:29:21] [INFO] Max iterations: 30
+[2025-10-14 21:29:21] [INFO] Found 6 seed files
+[2025-10-14 21:29:21] [INFO] Registered 5 mutators
+[2025-10-14 21:29:21] [INFO] Loaded 6 valid seeds
+[2025-10-14 21:29:21] [INFO] Starting fuzzing loop...
+[2025-10-14 21:32:07] [INFO] === Fuzzing session complete ===
+[2025-10-14 21:32:07] [INFO] Total iterations: 30
+[2025-10-14 21:32:07] [INFO] Total crashes: 0
+[2025-10-14 21:32:07] [INFO] Total timeouts: 30
+[2025-10-14 21:32:07] [INFO] Total errors: 0
+[2025-10-14 21:32:07] [INFO] Total time: 166 seconds
+[2025-10-14 21:32:07] [INFO] Average rate: 0.18 exec/s
+[2025-10-14 21:39:10] [INFO] === Starting fuzzing session ===
+[2025-10-14 21:39:10] [INFO] Target: SumatraPDF.exe
+[2025-10-14 21:39:10] [INFO] Timeout: 5000ms
+[2025-10-14 21:39:10] [INFO] Max iterations: 100
+[2025-10-14 21:39:10] [INFO] Found 6 seed files
+[2025-10-14 21:39:10] [INFO] Registered 5 mutators
+[2025-10-14 21:39:10] [INFO] Loaded 6 valid seeds
+[2025-10-14 21:39:10] [INFO] Starting fuzzing loop...
+[2025-10-14 21:48:23] [INFO] === Fuzzing session complete ===
+[2025-10-14 21:48:23] [INFO] Total iterations: 100
+[2025-10-14 21:48:23] [INFO] Total crashes: 0
+[2025-10-14 21:48:23] [INFO] Total timeouts: 100
+[2025-10-14 21:48:23] [INFO] Total errors: 0
+[2025-10-14 21:48:23] [INFO] Total time: 553 seconds
+[2025-10-14 21:48:23] [INFO] Average rate: 0.18 exec/s
+[2025-10-14 22:36:24] [INFO] === Starting fuzzing session ===
+[2025-10-14 22:36:24] [INFO] Target: SumatraPDF.exe
+[2025-10-14 22:36:24] [INFO] Timeout: 5000ms
+[2025-10-14 22:36:24] [INFO] Max iterations: 100
+[2025-10-14 22:36:24] [INFO] Found 31 seed files
+[2025-10-14 22:36:24] [INFO] Registered 5 mutators
+[2025-10-14 22:36:24] [INFO] Loaded 30 valid seeds
+[2025-10-14 22:36:24] [INFO] Starting fuzzing loop...
+[2025-10-14 22:44:51] [INFO] === Fuzzing session complete ===
+[2025-10-14 22:44:51] [INFO] Total iterations: 100
+[2025-10-14 22:44:51] [INFO] Total crashes: 0
+[2025-10-14 22:44:51] [INFO] Total timeouts: 100
+[2025-10-14 22:44:51] [INFO] Total errors: 0
+[2025-10-14 22:44:51] [INFO] Total time: 507 seconds
+[2025-10-14 22:44:51] [INFO] Average rate: 0.20 exec/s
+[2025-10-14 22:46:52] [INFO] === Starting fuzzing session ===
+[2025-10-14 22:46:52] [INFO] Target: SumatraPDF.exe
+[2025-10-14 22:46:52] [INFO] Timeout: 5000ms
+[2025-10-14 22:46:52] [INFO] Max iterations: 10
+[2025-10-14 22:46:52] [INFO] Found 31 seed files
+[2025-10-14 22:46:52] [INFO] Registered 5 mutators
+[2025-10-14 22:46:52] [INFO] Loaded 30 valid seeds
+[2025-10-14 22:46:52] [INFO] Starting fuzzing loop...
+[2025-10-14 22:47:43] [INFO] === Fuzzing session complete ===
+[2025-10-14 22:47:43] [INFO] Total iterations: 10
+[2025-10-14 22:47:43] [INFO] Total crashes: 0
+[2025-10-14 22:47:43] [INFO] Total timeouts: 10
+[2025-10-14 22:47:43] [INFO] Total errors: 0
+[2025-10-14 22:47:43] [INFO] Total time: 51 seconds
+[2025-10-14 22:47:43] [INFO] Average rate: 0.20 exec/s
+[2025-10-15 16:23:03] [INFO] === Starting fuzzing session ===
+[2025-10-15 16:23:03] [INFO] Target: SumatraPDF.exe
+[2025-10-15 16:23:03] [INFO] Timeout: 5000ms
+[2025-10-15 16:23:03] [INFO] Max iterations: 100
+[2025-10-15 16:23:03] [INFO] Found 31 seed files
+[2025-10-15 16:23:03] [INFO] Registered 5 mutators
+[2025-10-15 16:23:03] [INFO] Loaded 30 valid seeds
+[2025-10-15 16:23:03] [INFO] Starting fuzzing loop...
+[2025-10-15 16:32:15] [INFO] === Fuzzing session complete ===
+[2025-10-15 16:32:15] [INFO] Total iterations: 100
+[2025-10-15 16:32:15] [INFO] Total crashes: 0
+[2025-10-15 16:32:15] [INFO] Total timeouts: 100
+[2025-10-15 16:32:15] [INFO] Total errors: 0
+[2025-10-15 16:32:15] [INFO] Total time: 552 seconds
+[2025-10-15 16:32:15] [INFO] Average rate: 0.18 exec/s
+
+[2025-10-15 16:47:49] [INFO] === Starting fuzzing session ===
+[2025-10-15 16:47:49] [INFO] Target: SumatraPDF.exe
+[2025-10-15 16:47:49] [INFO] Timeout: 5000ms
+[2025-10-15 16:47:49] [INFO] Max iterations: 10
+[2025-10-15 16:47:49] [INFO] Found 31 seed files
+[2025-10-15 16:47:49] [INFO] Registered 5 mutators
+[2025-10-15 16:47:49] [INFO] Loaded 30 valid seeds
+[2025-10-15 16:47:49] [INFO] Starting fuzzing loop...
+[2025-10-15 16:48:45] [INFO] === Fuzzing session complete ===
+[2025-10-15 16:48:45] [INFO] Total iterations: 10
+[2025-10-15 16:48:45] [INFO] Total crashes: 0
+[2025-10-15 16:48:45] [INFO] Total timeouts: 10
+[2025-10-15 16:48:45] [INFO] Total errors: 0
+[2025-10-15 16:48:45] [INFO] Total time: 56 seconds
+[2025-10-15 16:48:45] [INFO] Average rate: 0.18 exec/s
+[2025-10-15 16:53:53] [INFO] === Starting fuzzing session ===
+[2025-10-15 16:53:53] [INFO] Target: SumatraPDF.exe
+[2025-10-15 16:53:53] [INFO] Timeout: 5000ms
+[2025-10-15 16:53:53] [INFO] Max iterations: 10
+[2025-10-15 16:53:53] [INFO] Found 31 seed files
+[2025-10-15 16:53:53] [INFO] Registered 5 mutators
+[2025-10-15 16:53:53] [INFO] Loaded 30 valid seeds
+[2025-10-15 16:53:53] [INFO] Starting fuzzing loop...
+[2025-10-15 16:54:48] [INFO] === Fuzzing session complete ===
+[2025-10-15 16:54:48] [INFO] Total iterations: 10
+[2025-10-15 16:54:48] [INFO] Total crashes: 0
+[2025-10-15 16:54:48] [INFO] Total timeouts: 10
+[2025-10-15 16:54:48] [INFO] Total errors: 0
+[2025-10-15 16:54:48] [INFO] Total time: 55 seconds
+[2025-10-15 16:54:48] [INFO] Average rate: 0.18 exec/s
+[2025-10-15 17:40:44] [INFO] === Starting fuzzing session ===
+[2025-10-15 17:40:44] [INFO] Target: SumatraPDF.exe
+[2025-10-15 17:40:44] [INFO] Timeout: 5000ms
+[2025-10-15 17:40:44] [INFO] Max iterations: 10
+[2025-10-15 17:40:44] [INFO] Found 31 seed files
+[2025-10-15 17:40:44] [INFO] Registered 5 mutators
+[2025-10-15 17:40:45] [INFO] Loaded 30 valid seeds
+[2025-10-15 17:40:45] [INFO] Starting fuzzing loop...
+[2025-10-15 17:41:40] [INFO] === Fuzzing session complete ===
+[2025-10-15 17:41:40] [INFO] Total iterations: 10
+[2025-10-15 17:41:40] [INFO] Total crashes: 0
+[2025-10-15 17:41:40] [INFO] Total timeouts: 10
+[2025-10-15 17:41:40] [INFO] Total errors: 0
+[2025-10-15 17:41:40] [INFO] Total time: 55 seconds
+[2025-10-15 17:41:40] [INFO] Average rate: 0.18 exec/s
+[2025-10-15 17:56:30] [INFO] === Starting fuzzing session ===
+[2025-10-15 17:56:30] [INFO] Target: SumatraPDF.exe
+[2025-10-15 17:56:30] [INFO] Timeout: 5000ms
+[2025-10-15 17:56:30] [INFO] Max iterations: 30
+[2025-10-15 17:56:30] [INFO] Found 31 seed files
+[2025-10-15 17:56:30] [INFO] Registered 5 mutators
+[2025-10-15 17:56:30] [INFO] Loaded 30 valid seeds
+[2025-10-15 17:56:30] [INFO] Starting fuzzing loop...
+[2025-10-15 17:59:16] [INFO] === Fuzzing session complete ===
+[2025-10-15 17:59:16] [INFO] Total iterations: 30
+[2025-10-15 17:59:16] [INFO] Total crashes: 0
+[2025-10-15 17:59:16] [INFO] Total timeouts: 30
+[2025-10-15 17:59:16] [INFO] Total errors: 0
+[2025-10-15 17:59:16] [INFO] Total time: 166 seconds
+[2025-10-15 17:59:16] [INFO] Average rate: 0.18 exec/s

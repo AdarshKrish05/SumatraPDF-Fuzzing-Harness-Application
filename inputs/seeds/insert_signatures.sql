@@ -1,0 +1,22 @@
+-- Run after: USE malware_scanner;
+INSERT INTO signatures (filename, hash, hash_type, is_malicious) VALUES
+('invoice_2025.pdf', 'fd178d5dc92dde534eac62a3ec2b3249e93f8815055a53ca7011708a3ad06745', 'SHA256', 0),
+('update_patch.exe', '4c12934a0314ecc7f5b493c11be0c1a21811cacf55c0035d4948030d869a4a46', 'SHA256', 1),
+('readme.txt', '298c43029f43334687af1175fe88aad102eadfe2e0d98e1e00cdb4b7d3ad502c', 'SHA256', 0),
+('installer.msi', '4d6157ff58f7c2468dc4bf84dbc5042fb14e82e48db039df61f380d951775380', 'SHA256', 1),
+('photo_backup.jpg', 'fba666596479fbddc9620d73a7020900563fc000865caaf2c2d5f53bd970f96b', 'SHA256', 0),
+('payload.bin', '22c6e8ac36bdd5f980d153a26b9928d0cfb788b0eff43367050b653c712b8d45', 'SHA256', 1),
+('notes.docx', '37379956d6610e0c038ec4e133e455ed82f77a1ca1fed0ec5eb4be9decfd10c1', 'SHA256', 0),
+('service.dll', 'f33fffab57ebea8ae346f51f9ce8a6d34117a23ad4cc1cf2d16165205c5c0bcc', 'SHA256', 1),
+('script.js', 'f709c0cc9679e14671181b65fbedbbc330f0d43b2fe79ebd235f9a58993c5bbc', 'SHA256', 0),
+('driver.sys', 'a8271e36fa66df5dad59ecf0c837d0887de8ccd9e6e6cec785f0f74584790bc5', 'SHA256', 1),
+('presentation.pptx', '584a8ae6974dbf6144fc42f76d1c210bebf10f82f2a0878784bb3713e695900e', 'SHA256', 0),
+('malicious.scr', 'db885462e63080367265a276a065628c6638f35ec7aca49c07b14fe5a08061f9', 'SHA256', 1),
+('archive.iso', 'dca7a4b4c1d96067e9ce29756fe83302bd3dbdc586ea610b3672e32a999ac317', 'SHA256', 0),
+('app_release.apk', '70d58539bfe77b6ee00ddd60c15bc7d50e90ca6c862f7176c9ba6d9b265ac6d6', 'SHA256', 1),
+('spreadsheet.xls', 'b3190fd672ff7ad3c7b576ff00af607328b035cc4934af4847dacfd4d447de01', 'SHA256', 0),
+('runme.bat', '4d417dfba97af028d5b7c883aa4ccb86a89ba825a797994861c55e6d20f9f023', 'SHA256', 1),
+('library.jar', 'e8a8b841acc7c471216e5203b4cbd110cc32f8e223444fac540df753b844c635', 'SHA256', 0),
+('executable.elf', 'c09a85ac03993d493f391a97557ee0b5ee72f04693b574e4f821eddb64d7c4ee', 'SHA256', 1),
+('image.png', 'd71a5cd486469e0821236a26d35ba4662641a850b14f1f47963dc44926c89373', 'SHA256', 0),
+('suspicious.sh', '7a35be230c596df5efd96a080084db25b4c00a8ca48cff02d85d6133d748d450', 'SHA256', 1);
